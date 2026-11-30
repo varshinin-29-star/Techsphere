@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="67" y1="35" x2="625" y2="395" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAF2FF"/>
+      <stop offset="1" stop-color="#DCEBFF"/>
+    </linearGradient>
+    <linearGradient id="cloud" x1="210" y1="128" x2="482" y2="278" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#D7E7FC"/>
+    </linearGradient>
+  </defs>
+  <rect x="15" y="15" width="650" height="390" rx="32" fill="url(#bg)"/>
+  <path d="M221 269h247c44 0 73-28 73-67 0-37-28-63-65-65-13-49-54-80-104-80-58 0-103 40-110 96-46 0-78 27-78 63 0 31 16 53 37 53Z" fill="url(#cloud)" stroke="#74A1DD" stroke-width="9"/>
+  <path d="M340 173v93m0 0 39-39m-39 39-39-39" stroke="#2763AC" stroke-linecap="round" stroke-linejoin="round" stroke-width="11"/>
+  <rect x="247" y="311" width="186" height="16" rx="8" fill="#9BBCE8"/>
+  <circle cx="139" cy="129" r="13" fill="#4D83C8"/>
+  <circle cx="526" cy="322" r="18" fill="#7FA8DD"/>
+  <circle cx="553" cy="105" r="9" fill="#5B8FD2"/>
+  <path d="m147 286 15-15 15 15m-15-15v41" stroke="#4D83C8" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+</svg>

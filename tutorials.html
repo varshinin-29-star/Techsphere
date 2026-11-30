@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Browse TechSphere programming tutorials and learning paths.">
+    <title>Programming Tutorials — TechSphere</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script><script src="app.js" defer></script>
+  </head>
+  <body><header id="site-header"></header><main>
+    <section class="section courses-section page-content" id="tutorials">
+      <div class="section-heading"><div><div class="eyebrow">LEARN BY BUILDING</div><h1>Programming <span>tutorials.</span></h1></div><p>Filter by language or topic and enroll in a learning path.</p></div>
+      <label class="search-box"><span aria-hidden="true">⌕</span><input id="course-search" type="search" aria-label="Search tutorials" placeholder="Search programming tutorials and topics..."><kbd>⌘ K</kbd></label>
+      <div class="category-filters" aria-label="Filter tutorials">
+        <button class="filter-chip active" type="button" data-course-filter="">All</button>
+        <button class="filter-chip" type="button" data-course-filter="C PROGRAMMING">C</button><button class="filter-chip" type="button" data-course-filter="C++">C++</button>
+        <button class="filter-chip" type="button" data-course-filter="JAVA">Java</button><button class="filter-chip" type="button" data-course-filter="PYTHON">Python</button>
+        <button class="filter-chip" type="button" data-course-filter="JAVASCRIPT">JavaScript</button><button class="filter-chip" type="button" data-course-filter="REACT.JS">React</button>
+        <button class="filter-chip" type="button" data-course-filter="NODE.JS">Node.js</button><button class="filter-chip" type="button" data-course-filter="DATA STRUCTURES">DSA</button>
+        <button class="filter-chip" type="button" data-course-filter="DATABASE">Databases</button><button class="filter-chip" type="button" data-course-filter="ARTIFICIAL INTELLIGENCE">AI</button>
+        <button class="filter-chip" type="button" data-course-filter="MACHINE LEARNING">Machine learning</button><button class="filter-chip" type="button" data-course-filter="CYBERSECURITY">Cybersecurity</button>
+        <button class="filter-chip" type="button" data-course-filter="CLOUD COMPUTING">Cloud</button><button class="filter-chip" type="button" data-course-filter="WEB DEVELOPMENT">Web</button>
+      </div>
+      <div id="course-status" class="catalog-message" role="status">Loading tutorials…</div><div id="course-grid" class="course-grid" aria-live="polite"></div>
+    </section>
+  </main><footer id="site-footer"></footer><div id="dialog-root"></div></body>
+</html>

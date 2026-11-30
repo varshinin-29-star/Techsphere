@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Your TechSphere learning and writing dashboard.">
+    <title>Dashboard — TechSphere</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script><script src="app.js" defer></script>
+  </head>
+  <body class="dashboard-page"><header id="site-header"></header><main>
+    <section class="section page-intro"><div class="eyebrow">YOUR LEARNING SPACE</div><h1 id="dashboard-title">Your <span>dashboard.</span></h1><p>Track enrolled tutorials and manage the articles you have written.</p><button class="button button-outline user-only hidden" id="sign-out" type="button">Sign out</button></section>
+    <section class="dashboard-section page-content">
+      <div class="section-heading"><div><div class="eyebrow">MY LEARNING</div><h2>Enrolled <span>tutorials.</span></h2></div></div>
+      <div id="dashboard-status" class="catalog-message">Sign in to load your dashboard.</div><div id="enrollment-list" class="enrollment-list"></div>
+    </section>
+    <section class="section page-content" id="article-quiz">
+      <div class="section-heading"><div><div class="eyebrow">QUICK KNOWLEDGE CHECK</div><h2>Article <span>quiz.</span></h2></div><p>Test what you picked up from the sample technical guides.</p></div>
+      <form class="challenge-card article-quiz-card" id="article-quiz-form">
+        <fieldset>
+          <legend>1. In C, which operator gets a variable’s address?</legend>
+          <label class="challenge-option"><input type="radio" name="q1" value="*" required><span>*</span></label>
+          <label class="challenge-option"><input type="radio" name="q1" value="&amp;"><span>&amp;</span></label>
+          <label class="challenge-option"><input type="radio" name="q1" value="->"><span>-&gt;</span></label>
+        </fieldset>
+        <fieldset>
+          <legend>2. When is JavaScript’s Promise.all useful?</legend>
+          <label class="challenge-option"><input type="radio" name="q2" value="parallel" required><span>Waiting for independent promises together</span></label>
+          <label class="challenge-option"><input type="radio" name="q2" value="sorting"><span>Sorting an array</span></label>
+          <label class="challenge-option"><input type="radio" name="q2" value="cancel"><span>Cancelling a promise</span></label>
+        </fieldset>
+        <fieldset>
+          <legend>3. What is one trade-off of adding a database index?</legend>
+          <label class="challenge-option"><input type="radio" name="q3" value="storage" required><span>It uses storage and adds work to writes</span></label>
+          <label class="challenge-option"><input type="radio" name="q3" value="backup"><span>It removes the need for backups</span></label>
+          <label class="challenge-option"><input type="radio" name="q3" value="duplicates"><span>It prevents all duplicate data</span></label>
+        </fieldset>
+        <div class="article-quiz-actions">
+          <button class="button button-primary" type="submit">Check answers →</button>
+          <button class="button button-outline" type="reset">Try again</button>
+        </div>
+        <p id="article-quiz-feedback" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+    <section class="section page-content" id="quiz-progress">
+      <div class="section-heading"><div><div class="eyebrow">YOUR MOMENTUM</div><h2>Learning <span>progress.</span></h2></div><p>Track articles read, quizzes completed, and achievements earned.</p></div>
+      <div class="quiz-progress-grid">
+        <article class="quiz-progress-card">
+          <span class="quiz-progress-label">TOPICS QUIZZED</span>
+          <p class="quiz-progress-value"><strong id="quiz-topics-completed">0</strong><span> / 14</span></p>
+          <div class="progress-track" role="progressbar" aria-label="Sample topic quizzes completed" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="quiz-progress-bar" style="width:0%"></span></div>
+        </article>
+        <article class="quiz-progress-card">
+          <span class="quiz-progress-label">ARTICLES READ</span>
+          <p class="quiz-progress-value"><strong id="read-articles-count">0</strong><span> / 14</span></p>
+          <div class="progress-track" role="progressbar" aria-label="Sample topic articles read" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="read-progress-bar" style="width:0%"></span></div>
+          <p class="quiz-progress-note">Mark a guide as read from its topic page.</p>
+        </article>
+        <article class="quiz-progress-card">
+          <span class="quiz-progress-label">BEST CORRECT ANSWERS</span>
+          <p class="quiz-progress-value"><strong id="quiz-best-answers">0</strong><span> / 14</span></p>
+          <p class="quiz-progress-note">Your highest score for each topic counts.</p>
+        </article>
+      </div>
+      <p class="quiz-progress-status" id="quiz-progress-status" role="status" aria-live="polite">Take an article quiz to start earning achievements. Progress is saved in this browser.</p>
+      <div class="achievement-list" id="quiz-achievement-list" role="list"></div>
+    </section>
+    <section class="section page-content" id="coding-progress">
+      <div class="section-heading"><div><div class="eyebrow">PRACTICE MAKES PROGRESS</div><h2>Coding <span>practice.</span></h2></div><a class="button button-outline" href="coding.html">Continue practicing →</a></div>
+      <div class="quiz-progress-grid">
+        <article class="quiz-progress-card">
+          <span class="quiz-progress-label">QUESTIONS SOLVED</span>
+          <p class="quiz-progress-value"><strong id="coding-solved-count">0</strong><span> / 25</span></p>
+          <div class="progress-track" role="progressbar" aria-label="Coding questions solved" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="coding-progress-bar" style="width:0%"></span></div>
+        </article>
+        <article class="quiz-progress-card">
+          <span class="quiz-progress-label">TOTAL ATTEMPTS</span>
+          <p class="quiz-progress-value"><strong id="coding-attempt-count">0</strong></p>
+          <p class="quiz-progress-note">Every submitted answer counts as an attempt.</p>
+        </article>
+        <article class="quiz-progress-card">
+          <span class="quiz-progress-label">ANSWER ACCURACY</span>
+          <p class="quiz-progress-value"><strong id="coding-accuracy">0%</strong></p>
+          <p class="quiz-progress-note">Correct answers divided by total attempts.</p>
+        </article>
+      </div>
+      <p class="quiz-progress-status" id="coding-progress-status" role="status" aria-live="polite"></p>
+    </section>
+    <section class="section page-content" id="reading-list-section">
+      <div class="section-heading"><div><div class="eyebrow">YOUR NEXT READS</div><h2>Reading <span>list.</span></h2></div><a class="button button-outline" href="explore.html">Explore topics →</a></div>
+      <div id="reading-list-status" class="catalog-message">Your reading list is empty. Save a sample guide from any topic page.</div>
+      <div id="reading-list" class="article-grid"></div>
+    </section>
+    <section class="section page-content">
+      <div class="section-heading"><div><div class="eyebrow">YOUR WRITING</div><h2>My <span>articles.</span></h2></div><a class="button button-primary" href="write.html">Write an article →</a></div>
+      <div id="my-articles-status" class="catalog-message">Sign in to load your articles.</div><div id="my-articles-list" class="article-grid"></div>
+      <p><a class="text-link" href="bookmarks.html">View saved bookmarks →</a></p>
+    </section>
+  </main><footer id="site-footer"></footer><div id="dialog-root"></div></body>
+</html>

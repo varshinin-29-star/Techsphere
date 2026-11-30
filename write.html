@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Write and publish a technical article on TechSphere.">
+    <title>Write an Article — TechSphere</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script><script src="app.js" defer></script>
+  </head>
+  <body><header id="site-header"></header><main>
+    <section class="section page-intro"><div class="eyebrow">SHARE WHAT YOU KNOW</div><h1>Write an <span>article.</span></h1><p>Save a draft to finish later or publish a practical guide for other developers.</p></section>
+    <section class="section page-content">
+      <form class="content-form article-form" id="article-form">
+        <label for="article-title">Article title</label><input id="article-title" maxlength="140" minlength="5" required placeholder="e.g. A friendly introduction to binary search">
+        <label for="article-category">Category</label><select id="article-category" required>
+          <option value="C Programming">C Programming</option><option value="C++">C++</option><option value="Java">Java</option><option value="Python">Python</option>
+          <option value="JavaScript">JavaScript</option><option value="React.js">React.js</option><option value="Node.js">Node.js</option>
+          <option value="Data Structures and Algorithms">Data Structures and Algorithms</option><option value="Database Management">Database Management</option>
+          <option value="Artificial Intelligence">Artificial Intelligence</option><option value="Machine Learning">Machine Learning</option>
+          <option value="Cybersecurity">Cybersecurity</option><option value="Cloud Computing">Cloud Computing</option><option value="Web Development">Web Development</option>
+        </select>
+        <label for="article-body">Article content</label><textarea id="article-body" minlength="40" required placeholder="Explain the idea, include examples, and share what helped you learn it."></textarea>
+        <div class="article-form-actions"><button class="button button-primary" type="submit">Publish article →</button><button class="button button-outline" id="save-draft" type="button">Save draft</button></div>
+        <p id="article-form-status" class="form-status" role="status"></p>
+      </form>
+    </section>
+  </main><footer id="site-footer"></footer><div id="dialog-root"></div></body>
+</html>

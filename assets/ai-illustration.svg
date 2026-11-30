@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" fill="none">
+  <rect x="15" y="15" width="650" height="390" rx="32" fill="#EAF2FF"/>
+  <path d="M340 80v65m-111-6 44 45m178-45-44 45M198 210h71m142 0h71m-255 71 46-44m178 44-46-44m-65 38v65" stroke="#83AEE4" stroke-linecap="round" stroke-width="8"/>
+  <circle cx="340" cy="210" r="69" fill="#1D4F91"/>
+  <text x="340" y="228" fill="#fff" font-family="Arial,sans-serif" font-size="49" font-weight="700" text-anchor="middle">AI</text>
+  <circle cx="340" cy="80" r="21" fill="#5B8FD2"/>
+  <circle cx="229" cy="139" r="21" fill="#78A8E8"/>
+  <circle cx="451" cy="139" r="21" fill="#78A8E8"/>
+  <circle cx="198" cy="210" r="21" fill="#5B8FD2"/>
+  <circle cx="482" cy="210" r="21" fill="#5B8FD2"/>
+  <circle cx="229" cy="281" r="21" fill="#78A8E8"/>
+  <circle cx="451" cy="281" r="21" fill="#78A8E8"/>
+  <circle cx="340" cy="340" r="21" fill="#5B8FD2"/>
+</svg>

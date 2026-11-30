@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Practice with the TechSphere daily coding challenge and browser playground.">
+    <title>Coding Playground — TechSphere</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script><script src="app.js" defer></script>
+  </head>
+  <body><header id="site-header"></header><main>
+    <section class="section page-intro"><div class="eyebrow">PRACTICE IN YOUR BROWSER</div><h1>Build it. <span>Run it.</span></h1><p>Try a quick programming question, then experiment in an isolated HTML/CSS/JavaScript preview.</p></section>
+    <section class="challenge-section" id="challenge">
+      <div class="challenge-copy"><div class="eyebrow"><span id="challenge-category">ARRAYS</span> · <span id="challenge-level">BEGINNER</span></div><h2>Think it <span>through.</span></h2><p id="daily-challenge-question">What is the time complexity of accessing an array element by index?</p></div>
+      <form class="challenge-card" id="daily-challenge"><fieldset id="challenge-options">
+        <legend>Choose the best answer</legend>
+      </fieldset><p class="challenge-progress" id="challenge-progress" aria-live="polite">Question 1 of 25 · Score 0/0</p><div class="challenge-actions"><button class="button button-primary" type="submit">Check answer →</button><button class="button button-outline" id="next-challenge" type="button">Next question →</button></div><p id="challenge-feedback" class="form-status" role="status" aria-live="polite"></p></form>
+    </section>
+    <section class="section feature-section" id="code-editor"><div class="section-heading"><div><div class="eyebrow">SANDBOXED HTML PREVIEW</div><h2>Online code <span>playground.</span></h2></div><p>Code runs in a restricted browser iframe, never on the Express server.</p></div>
+      <div class="editor-layout"><label class="editor-label" for="editor-code">HTML / CSS / JavaScript</label>
+        <textarea id="editor-code" spellcheck="false" aria-label="Code editor"><h1>Hello, TechSphere!</h1>
+<p>Build something small and make it yours.</p>
+<button onclick="document.querySelector('p').textContent = 'Your preview is working!'">Click me</button>
+<style>body{font:16px system-ui;padding:2rem;color:#14213d}button{padding:.6rem 1rem;border:0;border-radius:6px;background:#2563eb;color:#fff}</style></textarea>
+        <div class="editor-actions"><button class="button button-primary" id="run-code" type="button">Run preview ▶</button><button class="button button-outline" id="clear-code" type="button">Clear</button><button class="button button-outline" id="reset-code" type="button">Reset example</button><span id="editor-status" role="status">Runs in a restricted browser sandbox.</span></div>
+        <iframe id="editor-preview" title="Code editor preview" sandbox="allow-scripts" referrerpolicy="no-referrer"></iframe>
+      </div>
+    </section>
+  </main><footer id="site-footer"></footer><div id="dialog-root"></div></body>
+</html>

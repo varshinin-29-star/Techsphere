@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" fill="none">
+  <rect x="15" y="15" width="650" height="390" rx="32" fill="#EAF2FF"/>
+  <path d="m340 77 127 73v146l-127 73-127-73V150l127-73Z" fill="#1D4F91"/>
+  <path d="m340 106 101 58v117l-101 58-101-58V164l101-58Z" stroke="#78A8E8" stroke-width="8"/>
+  <text x="340" y="223" fill="#fff" font-family="Arial,sans-serif" font-size="51" font-weight="700" text-anchor="middle">Node</text>
+  <text x="340" y="263" fill="#BBD5FA" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle">.js</text>
+  <circle cx="154" cy="107" r="23" fill="#C5DCFF"/>
+  <circle cx="521" cy="320" r="29" fill="#B5D0F5"/>
+  <path d="M126 296h68m342-183h35" stroke="#5B8FD2" stroke-linecap="round" stroke-width="9"/>
+</svg>
